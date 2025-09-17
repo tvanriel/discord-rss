@@ -1,0 +1,14 @@
+services:
+  mysql:
+    image: mariadb:latest
+    environment:
+      - "MYSQL_ROOT_PASSWORD=root"
+    ports:
+      - 3306:3306
+
+    volumes:
+      - mysqldata:/var/lib/mysql:rw
+
+volumes:
+  mysqldata:
+

@@ -1,0 +1,24 @@
+version: "2"
+linters:
+  default: all
+
+  disable:
+    - varnamelen
+    - exhaustruct
+  settings:
+    ireturn:
+      allow:
+        - anon
+        - "error"
+    depguard:
+      rules:
+        main:
+          allow:
+            - $gostd
+            - go.uber.org/fx
+            - go.uber.org/zap
+            - github.com/tvanriel/cloudsdk/mysql
+            - github.com/tvanriel/cloudsdk/hclconfig
+            - github.com/tvanriel/cloudsdk/logging
+            - gorm.io/gorm
+            - github.com/mmcdole/gofeed
